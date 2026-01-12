@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(90deg, red, orange, #dcab89, blue, yellow);
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    height: 200px;
+    border: 10px solid black;
+    border-radius: 10px;
+    background: linear-gradient(45deg, red, blue, yellow);
+    text-align: center;
+    color: white;
+}
